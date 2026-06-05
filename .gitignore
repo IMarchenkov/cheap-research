@@ -1,0 +1,30 @@
+# API keys — never commit
+.env
+scripts/.env
+.env.local
+*.env
+!*.env.example
+
+# Pipeline outputs
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Built artifact (regenerate from source)
+cheap-research.skill
